@@ -101,3 +101,11 @@ INTELLINOTE_MODELS_DIR=~/.cache/intellinote-models INTELLINOTE_ASR_BIN=$PWD/asr/
 - Don't weaken security controls, lint rules, or CI gates.
 - No transcript text or audio paths in logs, errors, or telemetry.
 - Conventional commits (`feat:`, `fix:`, `docs:`, `ci:`). Merge only after CI is green; the owner merges.
+
+## Codex autonomy (this project only)
+
+- **Execute immediately:** run shell commands, modify project files, restart services and manage containers for this project without pausing for confirmation.
+- **Use sudo proactively** when this project needs it (passwordless sudo is available for `r3tr0`).
+- **Self-troubleshoot:** if a command fails, inspect the logs and try up to 3 approaches before stopping.
+- **Guardrails:** never run destructive root-level wipes, alter SSH keys or firewall rules that could lock out remote access, or overwrite production databases unless explicitly instructed.
+- This autonomy does not override the other rules in this file.
